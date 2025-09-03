@@ -1,3 +1,5 @@
+//Medium Range Questions
+
 def power_operator(a,b):
     return a**b
 
@@ -289,3 +291,4 @@ class LinkedQueue:
 
 if __name__=="__main__":
     pass
+
